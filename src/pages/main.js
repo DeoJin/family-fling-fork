@@ -60,7 +60,7 @@ function setup() {
             height: RENDER_HEIGHT,
             showAngleIndicator: false,
             wireframes: false,
-            background: "lightblue"
+            background: "/data/img/background-casa-de-clark.jpg"
         }
     })
 

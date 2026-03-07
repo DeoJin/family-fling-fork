@@ -82,6 +82,7 @@ SPRITES=(
   "/data/obstacles/steel-square.png"
   "/data/img/slingshot.png"
   "/data/img/pause-img.png"
+  "/data/img/background-casa-de-clark.jpg"
   "/data/font/angrybirds-regular.ttf"
 )
 for sprite in "${SPRITES[@]}"; do
