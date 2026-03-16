@@ -251,7 +251,6 @@ function firingEvents(stage) {
             stage.slingshot.elastic2.body.render.visible = false;
             if (event.body == stage.bird.body) {
                 firing = true;
-                stage.remaingBirds -= 1;
             }
         })
 
